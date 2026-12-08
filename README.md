@@ -4,12 +4,12 @@
 ![milestone](https://img.shields.io/badge/milestone-1_of_5-8a2be2)
 ![deps](https://img.shields.io/badge/dependencies-0-2ea44f)
 
-a tiny ad-blocking dns server, built one milestone at a time to learn rust.
+a tiny ad-blocking dns server, built one milestone at a time to test rust.
 a query goes out, an echo comes back.
 
 ## 🗺️ milestones
 
-| | milestone | you'll learn |
+| | milestone | you'll test |
 |---|---|---|
 | 🟣 | **1. parse a dns packet** ← you are here | structs, enums, slices, `Result` + `?`, lifetimes |
 | ⚪ | 2. udp forwarder on port 53 | `std::net::UdpSocket`, error handling |
